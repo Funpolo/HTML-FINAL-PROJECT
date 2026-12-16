@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <!-- metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Photo-Pac | Home</title>
+    <meta name="description" content="Photo-Pac HTML Final Project">
+    <meta name="robots" content="nofollow, noindex">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- main page -->
+<body>
+    <!-- empty for now untill js fills it with the logo and the menu-->
+    <header id="header"></header>
+    <main>
+        <section class="introPage">
+           
+            <h1>Photo-Pac is BACK!</h1>
+            <img src="images/camera-box.jpg" alt="Drawing of the Photo-Pac">
+
+            <p>The world's first disposable camera from 1948 is back for a new generation.</p>
+            <p>No film to load. No trips to the store. Just <strong>Aim - Snap - Mail!</strong></p>
+
+            <a class="shopButton" href="shop.html">Shop Cameras</a>
+        </section>
+
+        <!-- I did a ordered list inside a section because I felt that way it would be more orgianzed when it comes to the CSS -->
+        <section>
+            <h2>How Does It Work?</h2>
+
+            <ol class="listOfActions">
+                <li class="actions">
+                    <h2>1</h2>
+                    <h3>Aim</h3>
+                    <p>Pull up the little cardboard viewfinder and point it at your friends.</p>
+                </li>
+                
+                <li class="actions">
+                    <h2>2</h2>
+                    <h3>Snap</h3>
+                    <p>Take all 8 pictures. Push the film forward after each one.</p>
+                </li>
+                
+                <li class="actions">
+                    <h2>3</h2>
+                    <h3>Mail</h3>
+                    <p>Write your address on the side and drop the whole camera in a mailbox!</p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- I added figure and figurecaption because using a p element was too annoying and didn't look right -->
+        <section>
+            <h2>As Seen in 1949</h2>
+            <figure>
+                <img class="oldAd" src="images/newspaper-ad-1949.jpg" alt="1949 newspaper ad saying the Photo-Pac comes loaded and ready to use">
+                <figcaption>Our ad in the Fort Worth Star-Telegram, November 1949</figcaption>
+
+            </figure>
+            <p>
+                Back in 1949 a Photo-Pac cost only $1.29 and that included the developing!
+                You got 8 big prints and your negatives back in the mail.
+                We wanted to bring back that same fun, simple way of taking pictures.
+            </p>
+        </section>
+
+      <!-- trying to add some stuff to the page -->
+        <section>
+            <h2>What People Said </h2>
+            <p>"This month's prize gadget" - Mechanix Illustrated</p>
+           <!-- links to the about page-->
+            <p><a href="about.html">Read our whole story here</a></p>
+        </section>
+
+    </main>
+
+    <!-- the footer is added by the js -->
+    <footer id="footer"></footer>
+
+    
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

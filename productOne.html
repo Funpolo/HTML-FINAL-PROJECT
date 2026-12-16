@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<!-- matafdata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The Original 8 Photo-Pac camera">
+    <meta name="robots" content="nofollow, noindex">
+    <title>Photo-Pac | The Original 8</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- filled by the js -->
+    <header id="header"></header>
+    <main>
+
+        <p><a href="shop.html">&lt; Back to Shop</a></p>
+        <section class="productLayout">
+            <section class="productPics">
+                
+                <img id="mainPic" src="images/camera-box.jpg" alt="The Original Photo-Pac">
+                <!-- coulnd not fiugre the part below out but keeping in case I do -->
+                 
+                <!-- <figure class="thumbnail"> -->
+                    <!-- <img src="images/camera-box.jpg" alt="The Original Photo-Pac"> -->
+                    <!-- the reaosn the two other images are greadyed out is cuz I tried to find a way to switch between photos but didn't knnow how -->
+                    <!-- <img src="images/billboard-ad-1948.jpg" alt="1948 ad for the new Photo-Pac camera">
+                    <img src="images/inventor-weir.jpg" alt="Inventor A. D. Weir with the Photo-Pac"> -->
+                <!-- </figure> -->
+            </section>
+
+            
+            <section class="info">
+                <h1>The Original 8</h1>
+    
+                <p class="price">$12.99</p>
+                <p>
+                    This is the camera that started it all! It comes loaded with film and takes 8 pictures.
+                </p>
+                <h2>What You Get</h2>
+                <ul>
+                    <li>1 cardboard camera loaded with 35mm film</li>
+                    <li>8 pictures</li>
+                    <li>8 jumbo prints </li>
+                    <li>All your negatives back </li>
+                    <li>Developing included in the price</li>
+                </ul>
+
+                <!-- the buying part -->
+               <!-- I am sure there is a better way to do this but I just stuck with basic inputs -->
+                <!-- I looked up online and this type of inputs can be like the scroll thing and you can put a min and a max for it-->
+                <p>how many?</p>
+                <input type="number" id="quantity" value="1" min="1" max="20">
+                <p>Total: <strong id="total">$12.99</strong></p>
+                <button id="buttonForCart" type="button">Add to Cart</button>
+            </section>
+        </section>
+    </main>
+
+    <!-- footer gets added here by main.js -->
+    <footer id="footer"></footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- meatadata -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The Photo-Pac Party Pack">
+    <meta name="robots" content="nofollow, noindex">
+    <title>Photo-Pac | Party Pack</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- Second product page, same as the first and the thrid in terms of stuff so I don't need to explain it again -->
+ <!-- the reason for the seond and third page being more empty is beacsue I copied the basic layout of the first, added the content and the the commetns -->
+<body>
+
+    <!-- logo and menu get added by js -->
+    <header id="header"></header>
+
+    
+    <main>
+        <p><a href="shop.html"> Back to Shop</a></p>
+        <section class="productLayout">
+            <section class="productPics">
+                <img id="mainPic" src="images/woman-with-photo-pac.jpg" alt="A woman taking a picture with a Photo-Pac camera">
+
+            </section>
+
+            <section class="info">
+                <h1>Party Pack</h1>
+                <p class="price">$34.99</p>
+                <p>
+                    Going to a party, a wedding or a road trip? That's 24 pictures and you save
+                    almost $4!
+                </p>
+
+               
+                <h2>What You Get</h2>
+                <ul>
+                    <li>3 cardboard cameras loaded with film</li>
+                    <li>24 pictures in total</li>
+                    <li>24 jumbo prints</li>
+                    <li>All your negatives back</li>
+                    <li>Developing included in the price</li>
+                </ul>
+
+                <label for="quantity">How many?</label>
+                <input type="number" id="quantity" value="1" min="1" max="20">
+                <p>Total: <strong id="total">$34.99</strong></p>
+                <button id="buttonForCart" type="button">Add to Cart</button>
+            </section>
+        </section>
+
+    </main>
+
+    <!-- footer gets added byjs-->
+    <footer id="footer"></footer>
+
+    
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

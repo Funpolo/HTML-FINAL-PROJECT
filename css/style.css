@@ -1,0 +1,281 @@
+/* for the whole website */
+/* I didn't have time to find a font and I am doing this last min */
+body
+{
+    margin: 0; 
+    background-color: #f3e9d2;
+    color: #333333;
+    font-family: Georgia, "Times New Roman", serif; 
+    font-size: 18px;
+    line-height: 1.5; 
+}
+
+/* I added this because the pics were getting messed up and somehow this fixes it */
+img
+{
+    max-width: 100%;
+}
+
+h1, h2, h3, a
+{
+    color: #8b2500;
+}
+
+/* trying to be fancy */
+h1, h2, h3, .logo a
+{
+    font-family: "Courier New", Courier, monospace;
+}
+
+
+main
+{
+    /* so the text doesn't stretch super wide on big monitors */
+    /* I know there is a better way but I couldn't set it up right */
+    max-width: 1000px; 
+    margin: 0 auto; 
+    padding: 20px;
+}
+
+/* adds a cool white border outline*/
+.actions, .listOfTheProducts, form
+{
+    background-color: white;
+    border: 2px solid #333333;
+    padding: 15px;
+}
+
+/* using flex so I have the stuff lined up in a row rather than on top of each other*/
+.listOfActions, .products, .productLayout, .contactLayout
+{
+    display: flex;
+    gap: 20px; 
+}
+
+
+.listOfActions, nav ul
+{
+    list-style: none;
+    padding: 0;
+}
+
+/* my understanding of this is that the every row and cloum under this flex will be equal */
+.actions, .listOfTheProducts, .productPics, .info, .contactInfo, form
+{
+    flex: 1;
+}
+
+/* just giving the shoppping button in the main page and other buttons some flare */
+.shopButton, button
+{
+    display: inline-block;
+    background-color: #e8b04a;
+    color: black;
+    padding: 10px 20px;
+    border: 2px solid black;
+    font-size: 16px;
+    font-weight: bold;
+    /* needed to add this cuz of the <a> element */
+    text-decoration: none; 
+}
+
+
+.shopButton:hover, button:hover
+{
+    background-color: #8b2500;
+    color: white;
+}
+
+
+/* --------------------------------------------------------------------------------------------------------*/
+/* Header  */
+
+header
+{
+    background-color: #8b2500;
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    border-bottom: 5px solid #e8b04a; /* the gold line under it */
+}
+
+/* THe big title at the center */
+.logo a
+{
+    color: #ffe9a8; 
+    font-size: 40px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* the little slogan under the name */
+.logo p
+{
+    margin: 0;
+    font-style: italic;
+}
+
+/* my udnerstanding that the inline-block will put the nav childernd side by side which is what I want */
+nav li
+{
+    display: inline-block;
+    margin: 0 5px;
+}
+
+/* each menu link looks like a little box with a white outline */
+nav a
+{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 5px 12px;
+    border: 2px solid white;
+}
+
+/* I think this is cool, the active means that when you are on this page you will have a these effects applied */
+nav a:hover, nav a.active
+{
+    background-color: white;
+    color: #8b2500;
+}
+
+
+/* ------------------------------------------------------------------------------------- */
+/* the main page */
+
+/* the welcome box on the home page with the dashed border */
+.introPage
+{
+    text-align: center;
+    background-color: white;
+    border: 3px dashed #8b2500;
+    padding: 20px;
+}
+/* the pic in the main box on the index page */
+.introPage img
+{
+    width: 300px;
+}
+
+/* ---------------------------------------------------------------------------------------------- */
+/* product pages and shoppping */
+
+
+/* centers the text in the step boxes, the shop cards and under pictures */
+.actions, .listOfTheProducts
+{
+    text-align: center;
+}
+
+/* the big 1, 2, 3 numbers in the "How Does It Work?" boxes */
+.actions
+{
+    font-size: 40px;
+}
+
+/* the old newspaper ad on the home page, the white border makes it look like a photo */
+.oldAd
+{
+    width: 400px;
+    border: 4px solid white;
+}
+
+/* the picture of the inventor on the about page */
+.picture
+{
+    float: right; /* pushes it to the right so the text wraps around it */
+    width: 250px;
+    margin: 0 0 10px 20px;
+    border: 4px solid white;
+}
+
+/* without this the floating picture sticks out the bottom of its section */
+/* I am not sure if I could have chagned it in a different way */
+main section
+{
+    display: flow-root;
+}
+
+/* the little captions under the pictures */
+figcaption
+{
+    font-style: italic;
+}
+
+/* the pictures on the shop cards. trying to make them all the same height and size so it looks even */
+.listOfTheProducts img
+{
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+/* green prices so they stand out */
+.price
+{
+    font-size: 24px;
+    font-weight: bold;
+    color: green;
+}
+
+/* the big picture on the product pages */
+#mainPic
+{
+    width: 100%;
+    background-color: white;
+    border: 3px solid #333333;
+}
+
+
+/* ------------------------------------------------------------------ */
+/* contact page */
+
+/* block puts each label on its own line above its box */
+label
+{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* the boxes you type in */
+input, select, textarea
+{
+    width: 95%;
+    padding: 5px;
+    font-size: 16px;
+}
+
+/* the "How many?" box only needs to fit a small number */
+#quantity
+{
+    width: 60px;
+}
+
+/* a bit of space above the buttons so they're not stuck to the box above */
+button
+{
+    margin-top: 15px;
+}
+
+
+/* ------------------------------------------------------------------ */
+/* footer */
+
+
+footer
+{
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* gold links so they pop up on the dark grey background*/
+footer a
+{
+    color: #e8b04a;
+}
+
+
